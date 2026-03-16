@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Axel Obstacle Race</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-ui">
+        <h1 class="title">Axel Obstacle Race</h1>
+        <div class="header-container">
+            <div class="score">Score: 0</div>
+            <div>
+                <button id="btn-music" class="header-btn" title="Toggle Music">🔊</button>
+                <button id="btn-pause" class="header-btn" title="Pause Game">⏸️</button>
+            </div>
+        </div>
+        
+        <!-- Background Music -->
+        <audio id="bg-music" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+        
+        <div class="gameArea">
+            <!-- Four vertical road lines -->
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+            
+            <!-- Player car -->
+            <div class="car"></div>
+
+            <!-- Game Over Screen -->
+            <div class="game-over hide" id="gameOverScreen">
+                <h2>Game Over!</h2>
+                <p id="finalScore">Score: 0</p>
+                <button id="btn-restart" class="menu-btn">Restart</button>
+            </div>
+
+            <!-- Pause Menu Screen -->
+            <div class="pause-menu hide" id="pauseMenuScreen">
+                <h2>Paused</h2>
+                <button id="btn-resume" class="menu-btn">Resume</button>
+                <button id="btn-restart-pause" class="menu-btn">Restart</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn left-btn" id="btn-left">⬅️</button>
+            <button class="control-btn right-btn" id="btn-right">➡️</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
